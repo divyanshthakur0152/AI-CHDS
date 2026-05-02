@@ -9,9 +9,7 @@ myenv/
 logs/
 *.log
 
-# Dataset
-dataset/
-*.csv
+
 
 # ML models
 *.pkl
