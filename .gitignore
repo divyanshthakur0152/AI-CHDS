@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+myenv/
+
+# Logs
+logs/
+*.log
+
+# Dataset
+dataset/
+*.csv
+
+# ML models
+*.pkl
+*.h5
+*.model
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Runtime folders (optional)
+audio/
+screen/
+alerts/
